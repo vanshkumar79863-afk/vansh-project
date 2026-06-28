@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VersaCoach Student Dashboard - Track progress, manage courses, and access learning materials.">
+    <title>Student Dashboard - VersaCoach</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar glass-effect">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">VersaCoach</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><button class="dark-mode-toggle" onclick="toggleDarkMode()">🌙</button></li>
+                <li><a href="https://wa.me/919876543210" class="whatsapp-btn">💬 WhatsApp</a></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Header -->
+    <section class="dashboard-header">
+        <div class="dashboard-welcome glass-effect">
+            <div class="welcome-content">
+                <h1>Welcome Back, Rajesh! 👋</h1>
+                <p>You're making great progress. Keep it up!</p>
+            </div>
+            <div class="user-stats">
+                <div class="stat-box">
+                    <span class="stat-number">78%</span>
+                    <span class="stat-label">Overall Progress</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">24</span>
+                    <span class="stat-label">Days Streak</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">12/15</span>
+                    <span class="stat-label">Lessons Complete</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Dashboard Content -->
+    <section class="dashboard-content">
+        <div class="dashboard-container">
+            <!-- Left Sidebar -->
+            <aside class="dashboard-sidebar">
+                <div class="sidebar-section glass-effect">
+                    <h3>Navigation</h3>
+                    <ul class="sidebar-menu">
+                        <li><a href="#" class="active">📊 Dashboard</a></li>
+                        <li><a href="#">📚 My Courses</a></li>
+                        <li><a href="#">📅 Sessions</a></li>
+                        <li><a href="#">📝 Assignments</a></li>
+                        <li><a href="#">💬 Messages</a></li>
+                        <li><a href="#">⚙️ Settings</a></li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-section glass-effect">
+                    <h3>Quick Access</h3>
+                    <button class="btn btn-secondary btn-small">Book Session</button>
+                    <button class="btn btn-secondary btn-small">Download Materials</button>
+                </div>
+            </aside>
+
+            <!-- Main Content -->
+            <div class="dashboard-main">
+                <!-- Active Courses -->
+                <section class="dashboard-section">
+                    <h2>Your Active Courses</h2>
+                    <div class="courses-dashboard">
+                        <div class="dashboard-course glass-effect">
+                            <div class="course-header-dash">
+                                <h3>Career Acceleration</h3>
+                                <span class="course-badge-progress">75%</span>
+                            </div>
+                            <p class="course-instructor">Instructor: Meera Sharma</p>
+                            
+                            <div class="progress-bar-container">
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 75%;"></div>
+                                </div>
+                                <span class="progress-text">9/12 lessons completed</span>
+                            </div>
+
+                            <div class="course-actions">
+                                <button class="btn btn-primary btn-small">Continue Learning</button>
+                                <button class="btn btn-secondary btn-small">View Materials</button>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-course glass-effect">
+                            <div class="course-header-dash">
+                                <h3>Leadership Excellence</h3>
+                                <span class="course-badge-progress">50%</span>
+                            </div>
+                            <p class="course-instructor">Instructor: Arjun Joshi</p>
+                            
+                            <div class="progress-bar-container">
+                                <div class="progress-bar">
+                                    <div class="progress" style="width: 50%;"></div>
+                                </div>
+                                <span class="progress-text">5/10 lessons completed</span>
+                            </div>
+
+                            <div class="course-actions">
+                                <button class="btn btn-primary btn-small">Continue Learning</button>
+                                <button class="btn btn-secondary btn-small">View Materials</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Upcoming Sessions -->
+                <section class="dashboard-section">
+                    <h2>Upcoming Coaching Sessions</h2>
+                    <div class="sessions-list">
+                        <div class="session-card glass-effect">
+                            <div class="session-time">
+                                <span class="day">MON</span>
+                                <span class="date">15th Dec</span>
+                                <span class="time">2:00 PM IST</span>
+                            </div>
+                            <div class="session-details">
+                                <h4>Career Advancement Strategy</h4>
+                                <p>With Meera Sharma</p>
+                                <div class="session-meta">
+                                    <span>📱 Zoom Call</span>
+                                    <span>⏱️ 45 mins</span>
+                                </div>
+                            </div>
+                            <div class="session-actions">
+                                <button class="btn btn-primary btn-small">Join Session</button>
+                                <button class="btn btn-secondary btn-small">Reschedule</button>
+                            </div>
+                        </div>
+
+                        <div class="session-card glass-effect">
+                            <div class="session-time">
+                                <span class="day">WED</span>
+                                <span class="date">17th Dec</span>
+                                <span class="time">3:30 PM IST</span>
+                            </div>
+                            <div class="session-details">
+                                <h4>Leadership Team Building</h4>
+                                <p>With Arjun Joshi</p>
+                                <div class="session-meta">
+                                    <span>📱 Zoom Call</span>
+                                    <span>⏱️ 60 mins</span>
+                                </div>
+                            </div>
+                            <div class="session-actions">
+                                <button class="btn btn-primary btn-small">Join Session</button>
+                                <button class="btn btn-secondary btn-small">Reschedule</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Progress Tracking -->
+                <section class="dashboard-section">
+                    <h2>Your Progress Overview</h2>
+                    <div class="progress-overview glass-effect">
+                        <div class="progress-chart">
+                            <svg viewBox="0 0 200 200" class="progress-circle">
+                                <circle cx="100" cy="100" r="90" fill="none" stroke="#e5e7eb" stroke-width="20"/>
+                                <circle cx="100" cy="100" r="90" fill="none" stroke="#6366f1" stroke-width="20" 
+                                    stroke-dasharray="565 708" stroke-dashoffset="0" stroke-linecap="round"/>
+                                <text x="100" y="110" text-anchor="middle" font-size="36" font-weight="bold" fill="#6366f1">78%</text>
+                            </svg>
+                            <p>Overall Progress</p>
+                        </div>
+
+                        <div class="progress-stats">
+                            <div class="stat-item">
+                                <h4>Learning Consistency</h4>
+                                <div class="mini-bar">
+                                    <div class="mini-progress" style="width: 95%;"></div>
+                                </div>
+                                <span>95% attendance</span>
+                            </div>
+
+                            <div class="stat-item">
+                                <h4>Assignment Completion</h4>
+                                <div class="mini-bar">
+                                    <div class="mini-progress" style="width: 85%;"></div>
+                                </div>
+                                <span>85% on time</span>
+                            </div>
+
+                            <div class="stat-item">
+                                <h4>Engagement Score</h4>
+                                <div class="mini-bar">
+                                    <div class="mini-progress" style="width: 88%;"></div>
+                                </div>
+                                <span>88/100</span>
+                            </div>
+
+                            <div class="stat-item">
+                                <h4>Goal Progress</h4>
+                                <div class="mini-bar">
+                                    <div class="mini-progress" style="width: 72%;"></div>
+                                </div>
+                                <span>72% towards goal</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Achievements & Badges -->
+                <section class="dashboard-section">
+                    <h2>Achievements & Badges</h2>
+                    <div class="badges-grid">
+                        <div class="badge glass-effect achieved">
+                            <span class="badge-icon">🎯</span>
+                            <p class="badge-name">Goal Setter</p>
+                            <p class="badge-desc">Completed first goal</p>
+                        </div>
+
+                        <div class="badge glass-effect achieved">
+                            <span class="badge-icon">🔥</span>
+                            <p class="badge-name">Week Warrior</p>
+                            <p class="badge-desc">7-day learning streak</p>
+                        </div>
+
+                        <div class="badge glass-effect achieved">
+                            <span class="badge-icon">📚</span>
+                            <p class="badge-name">Knowledge Seeker</p>
+                            <p class="badge-desc">Completed 1st course</p>
+                        </div>
+
+                        <div class="badge glass-effect">
+                            <span class="badge-icon">⭐</span>
+                            <p class="badge-name">Excellence</p>
+                            <p class="badge-desc">Unlock next week</p>
+                        </div>
+
+                        <div class="badge glass-effect">
+                            <span class="badge-icon">🏆</span>
+                            <p class="badge-name">Master Class</p>
+                            <p class="badge-desc">Complete 3 courses</p>
+                        </div>
+
+                        <div class="badge glass-effect">
+                            <span class="badge-icon">🚀</span>
+                            <p class="badge-name">Momentum</p>
+                            <p class="badge-desc">14-day streak</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Resources & Support -->
+                <section class="dashboard-section">
+                    <h2>Resources & Support</h2>
+                    <div class="resources-grid">
+                        <div class="resource-card glass-effect">
+                            <h4>📖 Study Materials</h4>
+                            <p>Download course workbooks, templates, and guides</p>
+                            <button class="btn btn-secondary btn-small">Access Library</button>
+                        </div>
+
+                        <div class="resource-card glass-effect">
+                            <h4>🎓 Course Community</h4>
+                            <p>Connect with fellow students and share insights</p>
+                            <button class="btn btn-secondary btn-small">Join Community</button>
+                        </div>
+
+                        <div class="resource-card glass-effect">
+                            <h4>📞 Support Center</h4>
+                            <p>Get help with technical issues or course content</p>
+                            <button class="btn btn-secondary btn-small">Get Support</button>
+                        </div>
+
+                        <div class="resource-card glass-effect">
+                            <h4>💬 Contact Coach</h4>
+                            <p>Send direct message to your assigned coach</p>
+                            <button class="btn btn-secondary btn-small">Send Message</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Recommended Next Steps -->
+                <section class="dashboard-section">
+                    <h2>Recommended Next Steps</h2>
+                    <div class="recommendations glass-effect">
+                        <div class="recommendation-item">
+                            <span class="rec-icon">1️⃣</span>
+                            <div>
+                                <h4>Complete Module 10</h4>
+                                <p>You're 75% through Career Acceleration. One more module to go!</p>
+                                <button class="btn btn-primary btn-small">Continue →</button>
+                            </div>
+                        </div>
+
+                        <div class="recommendation-item">
+                            <span class="rec-icon">2️⃣</span>
+                            <div>
+                                <h4>Submit Assignment</h4>
+                                <p>Career transition plan due by Friday. Get feedback from your coach.</p>
+                                <button class="btn btn-primary btn-small">Submit →</button>
+                            </div>
+                        </div>
+
+                        <div class="recommendation-item">
+                            <span class="rec-icon">3️⃣</span>
+                            <div>
+                                <h4>Schedule Session</h4>
+                                <p>Book your next 1-on-1 coaching session to discuss progress.</p>
+                                <button class="btn btn-primary btn-small">Schedule →</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>VersaCoach</h4>
+                <p>Transforming lives through expert coaching and mentorship.</p>
+                <div class="social-links">
+                    <a href="#">📘</a>
+                    <a href="#">📷</a>
+                    <a href="#">💼</a>
+                    <a href="#">🐦</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Get In Touch</h4>
+                <p>Email: hello@versacoach.com</p>
+                <p>Phone: +1-800-COACH-NOW</p>
+                <p>Address: 123 Coach Street, Online, World</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 VersaCoach. All rights reserved. | <a href="#">Sitemap</a> | <a href="#">Privacy</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

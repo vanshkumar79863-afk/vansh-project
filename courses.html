@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VersaCoach Courses - Career, Leadership, Business Growth, and Personal Development coaching programs. Expert-led courses with guaranteed results.">
+    <meta name="keywords" content="coaching courses, career development, business growth, leadership training, online coaching programs">
+    <title>Courses - VersaCoach Online Coaching Programs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar glass-effect">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">VersaCoach</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="dark-mode-toggle" onclick="toggleDarkMode()"><span class="mode-icon">🌙</span></button></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="page-hero-content">
+            <h1>Our Courses</h1>
+            <p>Expert-Led Coaching Programs Designed for Your Success</p>
+        </div>
+    </section>
+
+    <!-- Background Visual Section -->
+    <section class="background-visual courses-visual">
+        <div class="visual-left">
+            <svg viewBox="0 0 400 500" class="learning-illustration">
+                <!-- Student sitting -->
+                <!-- Chair -->
+                <circle cx="200" cy="350" r="40" fill="#6366f1" opacity="0.3"/>
+                <rect x="185" y="390" width="30" height="80" fill="#8B7355"/>
+                
+                <!-- Person -->
+                <!-- Head -->
+                <circle cx="200" cy="200" r="22" fill="#F4A460"/>
+                <!-- Hair -->
+                <path d="M 178 180 Q 178 155 200 155 Q 222 155 222 180" fill="#8B4513"/>
+                <!-- Body -->
+                <rect x="185" y="225" width="30" height="60" fill="#3B82F6"/>
+                <!-- Arms -->
+                <line x1="185" y1="245" x2="150" y2="280" stroke="#F4A460" stroke-width="10"/>
+                <line x1="215" y1="245" x2="250" y2="280" stroke="#F4A460" stroke-width="10"/>
+                <!-- Legs -->
+                <rect x="190" y="285" width="8" height="80" fill="#2C3E50"/>
+                <rect x="202" y="285" width="8" height="80" fill="#2C3E50"/>
+                
+                <!-- Book in hand -->
+                <rect x="100" y="270" width="45" height="80" fill="#EC4899" rx="3"/>
+                <line x1="122" y1="270" x2="122" y2="350" stroke="white" stroke-width="2"/>
+                <!-- Book pages -->
+                <line x1="105" y1="285" x2="140" y2="285" stroke="white" stroke-width="1" opacity="0.7"/>
+                <line x1="105" y1="300" x2="140" y2="300" stroke="white" stroke-width="1" opacity="0.7"/>
+                <line x1="105" y1="315" x2="140" y2="315" stroke="white" stroke-width="1" opacity="0.7"/>
+                
+                <!-- Lamp -->
+                <circle cx="280" cy="220" r="12" fill="#f59e0b"/>
+                <rect x="276" y="235" width="8" height="120" fill="#333"/>
+                <rect x="250" y="355" width="60" height="8" fill="#333"/>
+                
+                <!-- Light rays from lamp -->
+                <g class="light-rays" opacity="0.5">
+                    <line x1="280" y1="235" x2="250" y2="280" stroke="#f59e0b" stroke-width="2"/>
+                    <line x1="280" y1="240" x2="310" y2="280" stroke="#f59e0b" stroke-width="2"/>
+                </g>
+            </svg>
+        </div>
+        <div class="visual-right">
+            <svg viewBox="0 0 400 500" class="courses-animation">
+                <!-- Course cards floating -->
+                <g class="card-float-1">
+                    <rect x="30" y="50" width="120" height="100" fill="#6366f1" rx="8"/>
+                    <text x="90" y="75" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Course 1</text>
+                    <rect x="40" y="90" width="100" height="3" fill="white" opacity="0.6"/>
+                    <text x="90" y="115" text-anchor="middle" fill="white" font-size="11">Career Path</text>
+                </g>
+                
+                <g class="card-float-2">
+                    <rect x="180" y="100" width="120" height="100" fill="#8b5cf6" rx="8"/>
+                    <text x="240" y="125" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Course 2</text>
+                    <rect x="190" y="140" width="100" height="3" fill="white" opacity="0.6"/>
+                    <text x="240" y="165" text-anchor="middle" fill="white" font-size="11">Leadership</text>
+                </g>
+                
+                <g class="card-float-3">
+                    <rect x="330" y="150" width="120" height="100" fill="#ec4899" rx="8"/>
+                    <text x="390" y="175" text-anchor="middle" fill="white" font-size="14" font-weight="bold">Course 3</text>
+                    <rect x="340" y="190" width="100" height="3" fill="white" opacity="0.6"/>
+                    <text x="390" y="215" text-anchor="middle" fill="white" font-size="11">Business</text>
+                </g>
+                
+                <!-- Connecting flow -->
+                <path d="M 150 100 Q 200 80 280 120" stroke="#6366f1" stroke-width="2" fill="none" stroke-dasharray="5 5"/>
+                <path d="M 300 150 Q 330 130 380 160" stroke="#8b5cf6" stroke-width="2" fill="none" stroke-dasharray="5 5"/>
+                
+                <!-- Progress circles -->
+                <g class="progress-circle-1">
+                    <circle cx="100" cy="300" r="35" fill="none" stroke="#6366f1" stroke-width="3" opacity="0.4"/>
+                    <circle cx="100" cy="300" r="35" fill="none" stroke="#6366f1" stroke-width="3" 
+                            stroke-dasharray="110 220" stroke-dashoffset="0" opacity="1"/>
+                    <text x="100" y="310" text-anchor="middle" fill="#6366f1" font-size="18" font-weight="bold">50%</text>
+                </g>
+                
+                <g class="progress-circle-2">
+                    <circle cx="250" cy="300" r="35" fill="none" stroke="#8b5cf6" stroke-width="3" opacity="0.4"/>
+                    <circle cx="250" cy="300" r="35" fill="none" stroke="#8b5cf6" stroke-width="3" 
+                            stroke-dasharray="165 220" stroke-dashoffset="0" opacity="1"/>
+                    <text x="250" y="310" text-anchor="middle" fill="#8b5cf6" font-size="18" font-weight="bold">75%</text>
+                </g>
+            </svg>
+        </div>
+    </section>
+        <div class="filter-options">
+            <button class="filter-btn active" onclick="filterCourses('all')">All Courses</button>
+            <button class="filter-btn" onclick="filterCourses('career')">Career</button>
+            <button class="filter-btn" onclick="filterCourses('business')">Business</button>
+            <button class="filter-btn" onclick="filterCourses('leadership')">Leadership</button>
+            <button class="filter-btn" onclick="filterCourses('personal')">Personal</button>
+        </div>
+    </section>
+
+    <!-- Courses Grid -->
+    <section class="courses-detailed">
+        <h2>All Courses</h2>
+        <div class="courses-full-grid">
+            <!-- Career Track -->
+            <div class="course-full-card glass-effect" data-category="career">
+                <div class="course-header">
+                    <h3>Career Acceleration</h3>
+                    <span class="course-level">Beginner to Pro</span>
+                </div>
+                <p class="course-description">Fast-track your career growth and land your dream job in 12 weeks</p>
+                
+                <div class="course-content">
+                    <h4>What You'll Learn:</h4>
+                    <ul class="course-points">
+                        <li>Resume optimization that gets interviews</li>
+                        <li>Interview mastery techniques</li>
+                        <li>Salary negotiation strategies</li>
+                        <li>Personal branding essentials</li>
+                        <li>LinkedIn profile optimization</li>
+                        <li>Career transition planning</li>
+                        <li>Networking for opportunities</li>
+                        <li>Long-term career strategy</li>
+                    </ul>
+                </div>
+
+                <div class="course-modules">
+                    <h4>📚 8 Modules</h4>
+                    <div class="module-flow">
+                        <div class="module-item">Foundations</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Strategy</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Execution</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Success</div>
+                    </div>
+                </div>
+
+                <div class="course-stats-detail">
+                    <span>⏱️ 12 Weeks</span>
+                    <span>👥 500+ Students</span>
+                    <span>⭐ 4.9/5 Rating</span>
+                </div>
+
+                <div class="price-section">
+                    <span class="course-price">₹49,999</span>
+                    <span class="original-price">₹89,999</span>
+                </div>
+
+                <button class="btn btn-primary course-enroll" onclick="enrollCourse('Career Acceleration')">Enroll Now</button>
+            </div>
+
+            <!-- Leadership Track -->
+            <div class="course-full-card glass-effect" data-category="leadership">
+                <div class="course-header">
+                    <h3>Leadership Excellence</h3>
+                    <span class="course-level">Intermediate to Advanced</span>
+                </div>
+                <p class="course-description">Master leadership skills and build high-performing teams</p>
+                
+                <div class="course-content">
+                    <h4>What You'll Learn:</h4>
+                    <ul class="course-points">
+                        <li>Transformational leadership principles</li>
+                        <li>Emotional intelligence development</li>
+                        <li>Team building and management</li>
+                        <li>Conflict resolution strategies</li>
+                        <li>Decision-making frameworks</li>
+                        <li>Change management expertise</li>
+                        <li>Executive presence building</li>
+                        <li>Strategic thinking and planning</li>
+                    </ul>
+                </div>
+
+                <div class="course-modules">
+                    <h4>📚 10 Modules</h4>
+                    <div class="module-flow">
+                        <div class="module-item">Self</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Others</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Organization</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Impact</div>
+                    </div>
+                </div>
+
+                <div class="course-stats-detail">
+                    <span>⏱️ 16 Weeks</span>
+                    <span>👥 450+ Students</span>
+                    <span>⭐ 4.95/5 Rating</span>
+                </div>
+
+                <div class="price-section">
+                    <span class="course-price">₹79,999</span>
+                    <span class="original-price">₹139,999</span>
+                </div>
+
+                <button class="btn btn-primary course-enroll" onclick="enrollCourse('Leadership Excellence')">Enroll Now</button>
+            </div>
+
+            <!-- Business Growth Track -->
+            <div class="course-full-card glass-effect" data-category="business">
+                <div class="course-header">
+                    <h3>Business Growth Mastery</h3>
+                    <span class="course-level">Advanced</span>
+                </div>
+                <p class="course-description">Scale your business to 10X growth with proven frameworks</p>
+                
+                <div class="course-content">
+                    <h4>What You'll Learn:</h4>
+                    <ul class="course-points">
+                        <li>Business model optimization</li>
+                        <li>Revenue scaling strategies</li>
+                        <li>Sales systems and pipelines</li>
+                        <li>Marketing automation tactics</li>
+                        <li>Customer acquisition mastery</li>
+                        <li>Team scaling and delegation</li>
+                        <li>Financial planning and metrics</li>
+                        <li>Exit strategy planning</li>
+                    </ul>
+                </div>
+
+                <div class="course-modules">
+                    <h4>📚 12 Modules</h4>
+                    <div class="module-flow">
+                        <div class="module-item">Foundation</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Growth</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Scale</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Exit</div>
+                    </div>
+                </div>
+
+                <div class="course-stats-detail">
+                    <span>⏱️ 20 Weeks</span>
+                    <span>👥 350+ Students</span>
+                    <span>⭐ 4.98/5 Rating</span>
+                </div>
+
+                <div class="price-section">
+                    <span class="course-price">₹99,999</span>
+                    <span class="original-price">₹179,999</span>
+                </div>
+
+                <button class="btn btn-primary course-enroll" onclick="enrollCourse('Business Growth')">Enroll Now</button>
+            </div>
+
+            <!-- Personal Development Track -->
+            <div class="course-full-card glass-effect" data-category="personal">
+                <div class="course-header">
+                    <h3>Personal Transformation</h3>
+                    <span class="course-level">All Levels</span>
+                </div>
+                <p class="course-description">Transform your life with confidence, purpose, and fulfillment</p>
+                
+                <div class="course-content">
+                    <h4>What You'll Learn:</h4>
+                    <ul class="course-points">
+                        <li>Self-discovery and purpose finding</li>
+                        <li>Confidence building techniques</li>
+                        <li>Goal setting and achievement</li>
+                        <li>Habit formation and breaking</li>
+                        <li>Mindset transformation</li>
+                        <li>Work-life balance mastery</li>
+                        <li>Relationships and communication</li>
+                        <li>Wellness and well-being</li>
+                    </ul>
+                </div>
+
+                <div class="course-modules">
+                    <h4>📚 10 Modules</h4>
+                    <div class="module-flow">
+                        <div class="module-item">Awareness</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Change</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Growth</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Mastery</div>
+                    </div>
+                </div>
+
+                <div class="course-stats-detail">
+                    <span>⏱️ 14 Weeks</span>
+                    <span>👥 600+ Students</span>
+                    <span>⭐ 4.92/5 Rating</span>
+                </div>
+
+                <div class="price-section">
+                    <span class="course-price">₹39,999</span>
+                    <span class="original-price">₹69,999</span>
+                </div>
+
+                <button class="btn btn-primary course-enroll" onclick="enrollCourse('Personal Development')">Enroll Now</button>
+            </div>
+
+            <!-- Sales Excellence Track -->
+            <div class="course-full-card glass-effect" data-category="business">
+                <div class="course-header">
+                    <h3>Sales Excellence</h3>
+                    <span class="course-level">Beginner to Advanced</span>
+                </div>
+                <p class="course-description">Master sales techniques and exceed your targets</p>
+                
+                <div class="course-content">
+                    <h4>What You'll Learn:</h4>
+                    <ul class="course-points">
+                        <li>Sales psychology and influence</li>
+                        <li>Prospecting and lead generation</li>
+                        <li>Effective sales conversations</li>
+                        <li>Objection handling mastery</li>
+                        <li>Closing techniques</li>
+                        <li>Deal negotiation skills</li>
+                        <li>Pipeline management</li>
+                        <li>Personal sales brand building</li>
+                    </ul>
+                </div>
+
+                <div class="course-modules">
+                    <h4>📚 8 Modules</h4>
+                    <div class="module-flow">
+                        <div class="module-item">Mindset</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Skills</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Process</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Results</div>
+                    </div>
+                </div>
+
+                <div class="course-stats-detail">
+                    <span>⏱️ 10 Weeks</span>
+                    <span>👥 400+ Students</span>
+                    <span>⭐ 4.88/5 Rating</span>
+                </div>
+
+                <div class="price-section">
+                    <span class="course-price">₹44,999</span>
+                    <span class="original-price">₹79,999</span>
+                </div>
+
+                <button class="btn btn-primary course-enroll" onclick="enrollCourse('Sales Excellence')">Enroll Now</button>
+            </div>
+
+            <!-- Communication Skills Track -->
+            <div class="course-full-card glass-effect" data-category="leadership">
+                <div class="course-header">
+                    <h3>Communication Mastery</h3>
+                    <span class="course-level">All Levels</span>
+                </div>
+                <p class="course-description">Master communication to lead, influence, and inspire</p>
+                
+                <div class="course-content">
+                    <h4>What You'll Learn:</h4>
+                    <ul class="course-points">
+                        <li>Verbal communication excellence</li>
+                        <li>Non-verbal communication</li>
+                        <li>Public speaking and presentation</li>
+                        <li>Listening skills mastery</li>
+                        <li>Difficult conversations handling</li>
+                        <li>Written communication</li>
+                        <li>Persuasion and influence</li>
+                        <li>Storytelling for impact</li>
+                    </ul>
+                </div>
+
+                <div class="course-modules">
+                    <h4>📚 9 Modules</h4>
+                    <div class="module-flow">
+                        <div class="module-item">Basics</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Advanced</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Mastery</div>
+                        <div class="arrow">→</div>
+                        <div class="module-item">Impact</div>
+                    </div>
+                </div>
+
+                <div class="course-stats-detail">
+                    <span>⏱️ 12 Weeks</span>
+                    <span>👥 550+ Students</span>
+                    <span>⭐ 4.93/5 Rating</span>
+                </div>
+
+                <div class="price-section">
+                    <span class="course-price">₹34,999</span>
+                    <span class="original-price">₹59,999</span>
+                </div>
+
+                <button class="btn btn-primary course-enroll" onclick="enrollCourse('Communication Mastery')">Enroll Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- What's Included Section -->
+    <section class="whats-included">
+        <h2>What's Included in Every Course?</h2>
+        <div class="includes-grid">
+            <div class="include-card glass-effect">
+                <h3>📹 Video Lessons</h3>
+                <p>High-quality, professionally produced video content</p>
+            </div>
+            <div class="include-card glass-effect">
+                <h3>👤 1-on-1 Sessions</h3>
+                <p>Personalized coaching sessions with expert coaches</p>
+            </div>
+            <div class="include-card glass-effect">
+                <h3>📚 Workbooks</h3>
+                <p>Downloadable workbooks and templates for practice</p>
+            </div>
+            <div class="include-card glass-effect">
+                <h3>👥 Community</h3>
+                <p>Access to exclusive student community and support group</p>
+            </div>
+            <div class="include-card glass-effect">
+                <h3>🎯 Progress Tracking</h3>
+                <p>Advanced tools to track your progress and achievements</p>
+            </div>
+            <div class="include-card glass-effect">
+                <h3>💬 Email Support</h3>
+                <p>Lifetime email support from our coaching team</p>
+            </div>
+            <div class="include-card glass-effect">
+                <h3>♻️ Lifetime Access</h3>
+                <p>Access course materials for life with free updates</p>
+            </div>
+            <div class="include-card glass-effect">
+                <h3>🏆 Certificate</h3>
+                <p>Professional completion certificate for your resume</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-content glass-effect">
+            <h2>Not Sure Which Course is Right?</h2>
+            <p>Book a free consultation with our advisors to find the perfect program for you</p>
+            <button class="btn btn-primary" onclick="openPopup()">Book Consultation</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>VersaCoach</h4>
+                <p>Transforming lives through expert coaching and mentorship.</p>
+                <div class="social-links">
+                    <a href="#">📘</a>
+                    <a href="#">📷</a>
+                    <a href="#">💼</a>
+                    <a href="#">🐦</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Get In Touch</h4>
+                <p>Email: hello@versacoach.com</p>
+                <p>Phone: +1-800-COACH-NOW</p>
+                <p>Address: 123 Coach Street, Online, World</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 VersaCoach. All rights reserved. | <a href="#">Sitemap</a> | <a href="#">Privacy</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

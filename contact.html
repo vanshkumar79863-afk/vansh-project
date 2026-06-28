@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact VersaCoach - Get in touch for coaching inquiries, partnerships, or support. We respond within 2 hours.">
+    <meta name="keywords" content="contact coaching, coaching inquiry, business inquiry, partnership, support">
+    <title>Contact Us - VersaCoach</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar glass-effect">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">VersaCoach</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><button class="dark-mode-toggle" onclick="toggleDarkMode()"><span class="mode-icon">🌙</span></button></li>
+            </ul>
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+        <div class="page-hero-content">
+            <h1>Get In Touch</h1>
+            <p>We'd love to hear from you. Send us a message!</p>
+        </div>
+    </section>
+
+    <!-- Background Visual Section -->
+    <section class="background-visual contact-visual">
+        <div class="visual-left">
+            <svg viewBox="0 0 400 500" class="contact-illustration">
+                <!-- Desk -->
+                <rect x="40" y="320" width="320" height="35" fill="#8B7355" rx="5"/>
+                <rect x="50" y="355" width="25" height="100" fill="#8B7355"/>
+                <rect x="325" y="355" width="25" height="100" fill="#8B7355"/>
+                
+                <!-- Person sitting at desk -->
+                <!-- Chair back -->
+                <rect x="160" y="280" width="80" height="40" fill="#3B82F6" rx="5"/>
+                
+                <!-- Head -->
+                <circle cx="200" cy="200" r="24" fill="#F4A460"/>
+                <!-- Hair -->
+                <path d="M 176 175 Q 176 150 200 150 Q 224 150 224 175" fill="#8B4513"/>
+                <!-- Face happy -->
+                <circle cx="195" cy="195" r="2" fill="#333"/>
+                <circle cx="205" cy="195" r="2" fill="#333"/>
+                <path d="M 195 205 Q 200 210 205 205" stroke="#333" stroke-width="1.5" fill="none"/>
+                
+                <!-- Body -->
+                <rect x="185" y="225" width="30" height="55" fill="#3B82F6"/>
+                
+                <!-- Arms on desk -->
+                <line x1="185" y1="245" x2="100" y2="300" stroke="#F4A460" stroke-width="10"/>
+                <line x1="215" y1="245" x2="300" y2="300" stroke="#F4A460" stroke-width="10"/>
+                
+                <!-- Hands on desk -->
+                <circle cx="100" cy="300" r="8" fill="#F4A460"/>
+                <circle cx="300" cy="300" r="8" fill="#F4A460"/>
+                
+                <!-- Legs -->
+                <rect x="190" y="280" width="8" height="80" fill="#2C3E50"/>
+                <rect x="202" y="280" width="8" height="80" fill="#2C3E50"/>
+                
+                <!-- Laptop on desk -->
+                <rect x="130" y="295" width="140" height="3" fill="#333"/>
+                <rect x="125" y="298" width="150" height="80" fill="#2C3E50" rx="3"/>
+                <rect x="130" y="303" width="140" height="70" fill="#34495E"/>
+                <!-- Laptop screen glow -->
+                <rect x="135" y="308" width="130" height="60" fill="#1e3a5f" opacity="0.5"/>
+                <line x1="145" y1="320" x2="255" y2="320" stroke="#6366f1" stroke-width="2" opacity="0.7"/>
+                <line x1="145" y1="335" x2="255" y2="335" stroke="#6366f1" stroke-width="1.5" opacity="0.5"/>
+                <line x1="145" y1="350" x2="255" y2="350" stroke="#6366f1" stroke-width="1.5" opacity="0.5"/>
+                
+                <!-- Phone ringing icon near person -->
+                <g class="phone-ring">
+                    <circle cx="320" cy="160" r="18" fill="#EC4899"/>
+                    <path d="M 310 155 L 315 145 M 330 155 L 325 145" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                    <text x="320" y="168" text-anchor="middle" fill="white" font-size="20">📱</text>
+                </g>
+            </svg>
+        </div>
+        <div class="visual-right">
+            <svg viewBox="0 0 400 500" class="message-animation">
+                <!-- Message bubbles -->
+                <g class="message-bubble-1">
+                    <rect x="30" y="80" width="160" height="60" fill="#6366f1" rx="12"/>
+                    <polygon points="30,130 20,150 30,140" fill="#6366f1"/>
+                    <text x="110" y="110" text-anchor="middle" fill="white" font-size="13">Hello! How can we</text>
+                    <text x="110" y="130" text-anchor="middle" fill="white" font-size="13">help you today?</text>
+                </g>
+                
+                <g class="message-bubble-2">
+                    <rect x="210" y="180" width="160" height="60" fill="#8b5cf6" rx="12"/>
+                    <polygon points="370,230 380,250 370,240" fill="#8b5cf6"/>
+                    <text x="290" y="210" text-anchor="middle" fill="white" font-size="13">I'd like to know more</text>
+                    <text x="290" y="230" text-anchor="middle" fill="white" font-size="13">about your coaching.</text>
+                </g>
+                
+                <g class="message-bubble-3">
+                    <rect x="30" y="280" width="160" height="60" fill="#ec4899" rx="12"/>
+                    <polygon points="30,330 20,350 30,340" fill="#ec4899"/>
+                    <text x="110" y="310" text-anchor="middle" fill="white" font-size="13">Perfect! Let's schedule</text>
+                    <text x="110" y="330" text-anchor="middle" fill="white" font-size="13">a free consultation.</text>
+                </g>
+                
+                <!-- Contact icons -->
+                <g class="contact-icon-1">
+                    <circle cx="100" cy="400" r="25" fill="#6366f1" opacity="0.7"/>
+                    <text x="100" y="410" text-anchor="middle" fill="white" font-size="24">📧</text>
+                </g>
+                
+                <g class="contact-icon-2">
+                    <circle cx="200" cy="420" r="25" fill="#8b5cf6" opacity="0.7"/>
+                    <text x="200" y="430" text-anchor="middle" fill="white" font-size="24">📞</text>
+                </g>
+                
+                <g class="contact-icon-3">
+                    <circle cx="300" cy="400" r="25" fill="#ec4899" opacity="0.7"/>
+                    <text x="300" y="410" text-anchor="middle" fill="white" font-size="24">💬</text>
+                </g>
+            </svg>
+        </div>
+    </section>
+        <div class="contact-container">
+            <!-- Contact Form -->
+            <div class="contact-form-wrapper glass-effect">
+                <h2>Send us a Message</h2>
+                <form id="contactForm" class="contact-form" onsubmit="handleContactSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your Full Name">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+1-800-COACH-NOW">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject" required>
+                            <option value="">Select a subject</option>
+                            <option value="general">General Inquiry</option>
+                            <option value="course">Course Information</option>
+                            <option value="business">Business Inquiry</option>
+                            <option value="partnership">Partnership Opportunity</option>
+                            <option value="technical">Technical Support</option>
+                            <option value="feedback">Feedback</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" required placeholder="Tell us more about your inquiry..." rows="6"></textarea>
+                    </div>
+
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="newsletter" name="newsletter">
+                        <label for="newsletter">Subscribe to our newsletter for updates and exclusive offers</label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                    <p class="form-note">We typically respond within 2 hours during business hours</p>
+                </form>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="contact-info-wrapper">
+                <h2>Contact Information</h2>
+                
+                <div class="info-card glass-effect">
+                    <h3>📍 Location</h3>
+                    <p>123 Coach Street<br>Online, World<br>Available 24/7</p>
+                </div>
+
+                <div class="info-card glass-effect">
+                    <h3>📧 Email</h3>
+                    <p><a href="mailto:hello@versacoach.com">hello@versacoach.com</a></p>
+                    <p><a href="mailto:support@versacoach.com">support@versacoach.com</a></p>
+                    <p><a href="mailto:business@versacoach.com">business@versacoach.com</a></p>
+                </div>
+
+                <div class="info-card glass-effect">
+                    <h3>📱 Phone</h3>
+                    <p><a href="tel:+18008822626">+1-800-COACH-NOW</a></p>
+                    <p>Mon-Fri: 9 AM - 6 PM EST</p>
+                    <p>Weekend: By Appointment</p>
+                </div>
+
+                <div class="info-card glass-effect">
+                    <h3>💬 Live Chat</h3>
+                    <p>Available on our website</p>
+                    <p>Response time: 2 hours</p>
+                    <button class="btn btn-secondary" onclick="openChat()">Start Chat</button>
+                </div>
+
+                <div class="info-card glass-effect">
+                    <h3>🤝 Follow Us</h3>
+                    <div class="social-links-large">
+                        <a href="#" title="Facebook">f</a>
+                        <a href="#" title="Instagram">📷</a>
+                        <a href="#" title="LinkedIn">in</a>
+                        <a href="#" title="Twitter">𝕏</a>
+                    </div>
+                </div>
+
+                <div class="info-card glass-effect cta-card">
+                    <h3>💡 Quick Actions</h3>
+                    <button class="btn btn-primary" onclick="openPopup()">Free Consultation</button>
+                    <button class="btn btn-secondary" onclick="window.location.href='courses.html'">Browse Courses</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Response Timeline -->
+    <section class="response-timeline">
+        <h2>Our Response Timeline</h2>
+        <div class="timeline">
+            <div class="timeline-item glass-effect">
+                <div class="timeline-marker">1</div>
+                <h3>Submit Inquiry</h3>
+                <p>Fill out the contact form with your details</p>
+            </div>
+            <div class="timeline-arrow">→</div>
+            <div class="timeline-item glass-effect">
+                <div class="timeline-marker">2</div>
+                <h3>Acknowledge</h3>
+                <p>We confirm receipt within 30 minutes</p>
+            </div>
+            <div class="timeline-arrow">→</div>
+            <div class="timeline-item glass-effect">
+                <div class="timeline-marker">3</div>
+                <h3>Respond</h3>
+                <p>Our team responds within 2 hours</p>
+            </div>
+            <div class="timeline-arrow">→</div>
+            <div class="timeline-item glass-effect">
+                <div class="timeline-marker">4</div>
+                <h3>Follow Up</h3>
+                <p>We continue support until resolution</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ for Contact -->
+    <section class="contact-faq">
+        <h2>Common Questions</h2>
+        <div class="faq-container">
+            <div class="faq-item glass-effect">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    What's the best way to reach you?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>You can reach us through multiple channels: Email (hello@versacoach.com), phone (+1-800-COACH-NOW), live chat on our website, WhatsApp, or by filling out this contact form. We respond to all inquiries within 2 hours during business hours.</p>
+                </div>
+            </div>
+
+            <div class="faq-item glass-effect">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    Do you offer free consultations?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes! Every client gets a free 30-minute consultation. During this session, we'll understand your goals, discuss the right coaching program, and create a personalized action plan. There's no obligation to purchase after the consultation.</p>
+                </div>
+            </div>
+
+            <div class="faq-item glass-effect">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    Are you available for corporate inquiries?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Absolutely! We work with companies of all sizes for team coaching, leadership development, and organizational coaching. Contact our business team at business@versacoach.com with your requirements.</p>
+                </div>
+            </div>
+
+            <div class="faq-item glass-effect">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    What time zones do you serve?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>We serve clients across all time zones globally. Our coaches are available 24/7 to accommodate different schedules. You can book sessions at a time that's convenient for you, whether it's early morning, evening, or weekends.</p>
+                </div>
+            </div>
+
+            <div class="faq-item glass-effect">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    Do you offer refunds?
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes, we offer a 100% money-back guarantee if you're not satisfied with your first month of coaching. We want you to be completely satisfied with our services, so there's no risk in trying VersaCoach.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-content glass-effect">
+            <h2>Ready to Start Your Coaching Journey?</h2>
+            <p>Let's connect and create your personalized transformation plan</p>
+            <button class="btn btn-primary" onclick="openPopup()">Book Your Free Consultation</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>VersaCoach</h4>
+                <p>Transforming lives through expert coaching and mentorship.</p>
+                <div class="social-links">
+                    <a href="#">📘</a>
+                    <a href="#">📷</a>
+                    <a href="#">💼</a>
+                    <a href="#">🐦</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Get In Touch</h4>
+                <p>Email: hello@versacoach.com</p>
+                <p>Phone: +1-800-COACH-NOW</p>
+                <p>Address: 123 Coach Street, Online, World</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 VersaCoach. All rights reserved. | <a href="#">Sitemap</a> | <a href="#">Privacy</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
